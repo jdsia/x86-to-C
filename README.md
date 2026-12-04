@@ -109,11 +109,11 @@ extern void saxpy_asm(int n, float A, const float *X, const float *Y, float *Z);
 
 ### C Version Output & Correctness Check
 <!-- Replace with your screenshot after saving it in screenshots/ -->
-![C Kernel Output and Correctness Check](<img width="1062" height="232" alt="unnamed" src="https://github.com/user-attachments/assets/fa378f6a-fbc0-401f-aea0-c08fcb7ee8b3" />)
+![C Kernel Output and Correctness Check](screenshots/Screenshot.C.png)
 
 ### x86-64 Version Output & Correctness Check
 <!-- Replace with your screenshot after saving it in screenshots/ -->
-![x86-64 Kernel Output and Correctness Check](<img width="1342" height="405" alt="unnamed-1" src="https://github.com/user-attachments/assets/50843765-08cd-434f-a9a5-979372505be3" />)
+![x86-64 Kernel Output and Correctness Check](screenshots/Screenshot.x86.png)
 
 <details>
 <summary>Sample Console Output (Release x64)</summary>
